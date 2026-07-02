@@ -1,0 +1,1505 @@
+[
+  {
+    "id": "pm_kisan",
+    "category": "Agriculture",
+    "state": "All",
+    "schemeType": "Central",
+    "officialWebsite": "https://example.gov.in/pm_kisan",
+    "helplineNumber": "1800-111-1000",
+    "applicationScreenshots": [
+      "https://placehold.co/400x600?text=App+Screen+1",
+      "https://placehold.co/400x600?text=App+Screen+2"
+    ],
+    "eligibility": {
+      "maxIncome": 500000,
+      "isFarmer": true
+    },
+    "translations": {
+      "en": {
+        "name": "PM-Kisan",
+        "description": "Description for PM-Kisan (Central Scheme)",
+        "benefit": "Benefit details for PM-Kisan",
+        "requiredDocuments": [
+          "Aadhaar Card",
+          "Bank Passbook",
+          "Income Certificate"
+        ],
+        "stepsToApply": [
+          "Visit the official portal",
+          "Register with Aadhaar",
+          "Fill the application form",
+          "Submit for verification"
+        ]
+      },
+      "te": {
+        "name": "PM-Kisan (తెలుగు)",
+        "description": "PM-Kisan కోసం వివరణ",
+        "benefit": "PM-Kisan ప్రయోజనాలు",
+        "requiredDocuments": [
+          "ఆధార్ కార్డు",
+          "బ్యాంక్ పాస్ బుక్",
+          "ఆదాయ ధృవీకరణ పత్రం"
+        ],
+        "stepsToApply": [
+          "అధికారిక పోర్టల్ ని సందర్శించండి",
+          "ఆధార్ తో రిజిస్టర్ చేసుకోండి",
+          "దరఖాస్తు ఫారం నింపండి",
+          "పరిశీలన కోసం సమర్పించండి"
+        ]
+      },
+      "hi": {
+        "name": "PM-Kisan (हिंदी)",
+        "description": "PM-Kisan के लिए विवरण",
+        "benefit": "PM-Kisan के लाभ",
+        "requiredDocuments": [
+          "आधार कार्ड",
+          "बैंक पासबुक",
+          "आय प्रमाण पत्र"
+        ],
+        "stepsToApply": [
+          "आधिकारिक पोर्टल पर जाएं",
+          "आधार के साथ पंजीकरण करें",
+          "आवेदन पत्र भरें",
+          "सत्यापन के लिए जमा करें"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ayushman_bharat",
+    "category": "Healthcare",
+    "state": "All",
+    "schemeType": "Central",
+    "officialWebsite": "https://example.gov.in/ayushman_bharat",
+    "helplineNumber": "1800-111-1001",
+    "applicationScreenshots": [
+      "https://placehold.co/400x600?text=App+Screen+1",
+      "https://placehold.co/400x600?text=App+Screen+2"
+    ],
+    "eligibility": {
+      "maxIncome": 500000
+    },
+    "translations": {
+      "en": {
+        "name": "Ayushman Bharat",
+        "description": "Description for Ayushman Bharat (Central Scheme)",
+        "benefit": "Benefit details for Ayushman Bharat",
+        "requiredDocuments": [
+          "Aadhaar Card",
+          "Bank Passbook",
+          "Income Certificate"
+        ],
+        "stepsToApply": [
+          "Visit the official portal",
+          "Register with Aadhaar",
+          "Fill the application form",
+          "Submit for verification"
+        ]
+      },
+      "te": {
+        "name": "Ayushman Bharat (తెలుగు)",
+        "description": "Ayushman Bharat కోసం వివరణ",
+        "benefit": "Ayushman Bharat ప్రయోజనాలు",
+        "requiredDocuments": [
+          "ఆధార్ కార్డు",
+          "బ్యాంక్ పాస్ బుక్",
+          "ఆదాయ ధృవీకరణ పత్రం"
+        ],
+        "stepsToApply": [
+          "అధికారిక పోర్టల్ ని సందర్శించండి",
+          "ఆధార్ తో రిజిస్టర్ చేసుకోండి",
+          "దరఖాస్తు ఫారం నింపండి",
+          "పరిశీలన కోసం సమర్పించండి"
+        ]
+      },
+      "hi": {
+        "name": "Ayushman Bharat (हिंदी)",
+        "description": "Ayushman Bharat के लिए विवरण",
+        "benefit": "Ayushman Bharat के लाभ",
+        "requiredDocuments": [
+          "आधार कार्ड",
+          "बैंक पासबुक",
+          "आय प्रमाण पत्र"
+        ],
+        "stepsToApply": [
+          "आधिकारिक पोर्टल पर जाएं",
+          "आधार के साथ पंजीकरण करें",
+          "आवेदन पत्र भरें",
+          "सत्यापन के लिए जमा करें"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pm_awas_yojana",
+    "category": "Housing",
+    "state": "All",
+    "schemeType": "Central",
+    "officialWebsite": "https://example.gov.in/pm_awas_yojana",
+    "helplineNumber": "1800-111-1002",
+    "applicationScreenshots": [
+      "https://placehold.co/400x600?text=App+Screen+1",
+      "https://placehold.co/400x600?text=App+Screen+2"
+    ],
+    "eligibility": {
+      "maxIncome": 200000
+    },
+    "translations": {
+      "en": {
+        "name": "PM Awas Yojana",
+        "description": "Description for PM Awas Yojana (Central Scheme)",
+        "benefit": "Benefit details for PM Awas Yojana",
+        "requiredDocuments": [
+          "Aadhaar Card",
+          "Bank Passbook",
+          "Income Certificate"
+        ],
+        "stepsToApply": [
+          "Visit the official portal",
+          "Register with Aadhaar",
+          "Fill the application form",
+          "Submit for verification"
+        ]
+      },
+      "te": {
+        "name": "PM Awas Yojana (తెలుగు)",
+        "description": "PM Awas Yojana కోసం వివరణ",
+        "benefit": "PM Awas Yojana ప్రయోజనాలు",
+        "requiredDocuments": [
+          "ఆధార్ కార్డు",
+          "బ్యాంక్ పాస్ బుక్",
+          "ఆదాయ ధృవీకరణ పత్రం"
+        ],
+        "stepsToApply": [
+          "అధికారిక పోర్టల్ ని సందర్శించండి",
+          "ఆధార్ తో రిజిస్టర్ చేసుకోండి",
+          "దరఖాస్తు ఫారం నింపండి",
+          "పరిశీలన కోసం సమర్పించండి"
+        ]
+      },
+      "hi": {
+        "name": "PM Awas Yojana (हिंदी)",
+        "description": "PM Awas Yojana के लिए विवरण",
+        "benefit": "PM Awas Yojana के लाभ",
+        "requiredDocuments": [
+          "आधार कार्ड",
+          "बैंक पासबुक",
+          "आय प्रमाण पत्र"
+        ],
+        "stepsToApply": [
+          "आधिकारिक पोर्टल पर जाएं",
+          "आधार के साथ पंजीकरण करें",
+          "आवेदन पत्र भरें",
+          "सत्यापन के लिए जमा करें"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sukanya_samriddhi",
+    "category": "Women & Children",
+    "state": "All",
+    "schemeType": "Central",
+    "officialWebsite": "https://example.gov.in/sukanya_samriddhi",
+    "helplineNumber": "1800-111-1003",
+    "applicationScreenshots": [
+      "https://placehold.co/400x600?text=App+Screen+1",
+      "https://placehold.co/400x600?text=App+Screen+2"
+    ],
+    "eligibility": {
+      "maxIncome": 500000
+    },
+    "translations": {
+      "en": {
+        "name": "Sukanya Samriddhi Yojana",
+        "description": "Description for Sukanya Samriddhi Yojana (Central Scheme)",
+        "benefit": "Benefit details for Sukanya Samriddhi Yojana",
+        "requiredDocuments": [
+          "Aadhaar Card",
+          "Bank Passbook",
+          "Income Certificate"
+        ],
+        "stepsToApply": [
+          "Visit the official portal",
+          "Register with Aadhaar",
+          "Fill the application form",
+          "Submit for verification"
+        ]
+      },
+      "te": {
+        "name": "Sukanya Samriddhi Yojana (తెలుగు)",
+        "description": "Sukanya Samriddhi Yojana కోసం వివరణ",
+        "benefit": "Sukanya Samriddhi Yojana ప్రయోజనాలు",
+        "requiredDocuments": [
+          "ఆధార్ కార్డు",
+          "బ్యాంక్ పాస్ బుక్",
+          "ఆదాయ ధృవీకరణ పత్రం"
+        ],
+        "stepsToApply": [
+          "అధికారిక పోర్టల్ ని సందర్శించండి",
+          "ఆధార్ తో రిజిస్టర్ చేసుకోండి",
+          "దరఖాస్తు ఫారం నింపండి",
+          "పరిశీలన కోసం సమర్పించండి"
+        ]
+      },
+      "hi": {
+        "name": "Sukanya Samriddhi Yojana (हिंदी)",
+        "description": "Sukanya Samriddhi Yojana के लिए विवरण",
+        "benefit": "Sukanya Samriddhi Yojana के लाभ",
+        "requiredDocuments": [
+          "आधार कार्ड",
+          "बैंक पासबुक",
+          "आय प्रमाण पत्र"
+        ],
+        "stepsToApply": [
+          "आधिकारिक पोर्टल पर जाएं",
+          "आधार के साथ पंजीकरण करें",
+          "आवेदन पत्र भरें",
+          "सत्यापन के लिए जमा करें"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pm_mudra_yojana",
+    "category": "Business",
+    "state": "All",
+    "schemeType": "Central",
+    "officialWebsite": "https://example.gov.in/pm_mudra_yojana",
+    "helplineNumber": "1800-111-1004",
+    "applicationScreenshots": [
+      "https://placehold.co/400x600?text=App+Screen+1",
+      "https://placehold.co/400x600?text=App+Screen+2"
+    ],
+    "eligibility": {
+      "maxIncome": 500000
+    },
+    "translations": {
+      "en": {
+        "name": "PM Mudra Yojana",
+        "description": "Description for PM Mudra Yojana (Central Scheme)",
+        "benefit": "Benefit details for PM Mudra Yojana",
+        "requiredDocuments": [
+          "Aadhaar Card",
+          "Bank Passbook",
+          "Income Certificate"
+        ],
+        "stepsToApply": [
+          "Visit the official portal",
+          "Register with Aadhaar",
+          "Fill the application form",
+          "Submit for verification"
+        ]
+      },
+      "te": {
+        "name": "PM Mudra Yojana (తెలుగు)",
+        "description": "PM Mudra Yojana కోసం వివరణ",
+        "benefit": "PM Mudra Yojana ప్రయోజనాలు",
+        "requiredDocuments": [
+          "ఆధార్ కార్డు",
+          "బ్యాంక్ పాస్ బుక్",
+          "ఆదాయ ధృవీకరణ పత్రం"
+        ],
+        "stepsToApply": [
+          "అధికారిక పోర్టల్ ని సందర్శించండి",
+          "ఆధార్ తో రిజిస్టర్ చేసుకోండి",
+          "దరఖాస్తు ఫారం నింపండి",
+          "పరిశీలన కోసం సమర్పించండి"
+        ]
+      },
+      "hi": {
+        "name": "PM Mudra Yojana (हिंदी)",
+        "description": "PM Mudra Yojana के लिए विवरण",
+        "benefit": "PM Mudra Yojana के लाभ",
+        "requiredDocuments": [
+          "आधार कार्ड",
+          "बैंक पासबुक",
+          "आय प्रमाण पत्र"
+        ],
+        "stepsToApply": [
+          "आधिकारिक पोर्टल पर जाएं",
+          "आधार के साथ पंजीकरण करें",
+          "आवेदन पत्र भरें",
+          "सत्यापन के लिए जमा करें"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pm_ujjwala_yojana",
+    "category": "Energy",
+    "state": "All",
+    "schemeType": "Central",
+    "officialWebsite": "https://example.gov.in/pm_ujjwala_yojana",
+    "helplineNumber": "1800-111-1005",
+    "applicationScreenshots": [
+      "https://placehold.co/400x600?text=App+Screen+1",
+      "https://placehold.co/400x600?text=App+Screen+2"
+    ],
+    "eligibility": {
+      "maxIncome": 500000
+    },
+    "translations": {
+      "en": {
+        "name": "PM Ujjwala Yojana",
+        "description": "Description for PM Ujjwala Yojana (Central Scheme)",
+        "benefit": "Benefit details for PM Ujjwala Yojana",
+        "requiredDocuments": [
+          "Aadhaar Card",
+          "Bank Passbook",
+          "Income Certificate"
+        ],
+        "stepsToApply": [
+          "Visit the official portal",
+          "Register with Aadhaar",
+          "Fill the application form",
+          "Submit for verification"
+        ]
+      },
+      "te": {
+        "name": "PM Ujjwala Yojana (తెలుగు)",
+        "description": "PM Ujjwala Yojana కోసం వివరణ",
+        "benefit": "PM Ujjwala Yojana ప్రయోజనాలు",
+        "requiredDocuments": [
+          "ఆధార్ కార్డు",
+          "బ్యాంక్ పాస్ బుక్",
+          "ఆదాయ ధృవీకరణ పత్రం"
+        ],
+        "stepsToApply": [
+          "అధికారిక పోర్టల్ ని సందర్శించండి",
+          "ఆధార్ తో రిజిస్టర్ చేసుకోండి",
+          "దరఖాస్తు ఫారం నింపండి",
+          "పరిశీలన కోసం సమర్పించండి"
+        ]
+      },
+      "hi": {
+        "name": "PM Ujjwala Yojana (हिंदी)",
+        "description": "PM Ujjwala Yojana के लिए विवरण",
+        "benefit": "PM Ujjwala Yojana के लाभ",
+        "requiredDocuments": [
+          "आधार कार्ड",
+          "बैंक पासबुक",
+          "आय प्रमाण पत्र"
+        ],
+        "stepsToApply": [
+          "आधिकारिक पोर्टल पर जाएं",
+          "आधार के साथ पंजीकरण करें",
+          "आवेदन पत्र भरें",
+          "सत्यापन के लिए जमा करें"
+        ]
+      }
+    }
+  },
+  {
+    "id": "atal_pension_yojana",
+    "category": "Finance",
+    "state": "All",
+    "schemeType": "Central",
+    "officialWebsite": "https://example.gov.in/atal_pension_yojana",
+    "helplineNumber": "1800-111-1006",
+    "applicationScreenshots": [
+      "https://placehold.co/400x600?text=App+Screen+1",
+      "https://placehold.co/400x600?text=App+Screen+2"
+    ],
+    "eligibility": {
+      "maxIncome": 500000
+    },
+    "translations": {
+      "en": {
+        "name": "Atal Pension Yojana",
+        "description": "Description for Atal Pension Yojana (Central Scheme)",
+        "benefit": "Benefit details for Atal Pension Yojana",
+        "requiredDocuments": [
+          "Aadhaar Card",
+          "Bank Passbook",
+          "Income Certificate"
+        ],
+        "stepsToApply": [
+          "Visit the official portal",
+          "Register with Aadhaar",
+          "Fill the application form",
+          "Submit for verification"
+        ]
+      },
+      "te": {
+        "name": "Atal Pension Yojana (తెలుగు)",
+        "description": "Atal Pension Yojana కోసం వివరణ",
+        "benefit": "Atal Pension Yojana ప్రయోజనాలు",
+        "requiredDocuments": [
+          "ఆధార్ కార్డు",
+          "బ్యాంక్ పాస్ బుక్",
+          "ఆదాయ ధృవీకరణ పత్రం"
+        ],
+        "stepsToApply": [
+          "అధికారిక పోర్టల్ ని సందర్శించండి",
+          "ఆధార్ తో రిజిస్టర్ చేసుకోండి",
+          "దరఖాస్తు ఫారం నింపండి",
+          "పరిశీలన కోసం సమర్పించండి"
+        ]
+      },
+      "hi": {
+        "name": "Atal Pension Yojana (हिंदी)",
+        "description": "Atal Pension Yojana के लिए विवरण",
+        "benefit": "Atal Pension Yojana के लाभ",
+        "requiredDocuments": [
+          "आधार कार्ड",
+          "बैंक पासबुक",
+          "आय प्रमाण पत्र"
+        ],
+        "stepsToApply": [
+          "आधिकारिक पोर्टल पर जाएं",
+          "आधार के साथ पंजीकरण करें",
+          "आवेदन पत्र भरें",
+          "सत्यापन के लिए जमा करें"
+        ]
+      }
+    }
+  },
+  {
+    "id": "jan_dhan_yojana",
+    "category": "Finance",
+    "state": "All",
+    "schemeType": "Central",
+    "officialWebsite": "https://example.gov.in/jan_dhan_yojana",
+    "helplineNumber": "1800-111-1007",
+    "applicationScreenshots": [
+      "https://placehold.co/400x600?text=App+Screen+1",
+      "https://placehold.co/400x600?text=App+Screen+2"
+    ],
+    "eligibility": {
+      "maxIncome": 500000
+    },
+    "translations": {
+      "en": {
+        "name": "Jan Dhan Yojana",
+        "description": "Description for Jan Dhan Yojana (Central Scheme)",
+        "benefit": "Benefit details for Jan Dhan Yojana",
+        "requiredDocuments": [
+          "Aadhaar Card",
+          "Bank Passbook",
+          "Income Certificate"
+        ],
+        "stepsToApply": [
+          "Visit the official portal",
+          "Register with Aadhaar",
+          "Fill the application form",
+          "Submit for verification"
+        ]
+      },
+      "te": {
+        "name": "Jan Dhan Yojana (తెలుగు)",
+        "description": "Jan Dhan Yojana కోసం వివరణ",
+        "benefit": "Jan Dhan Yojana ప్రయోజనాలు",
+        "requiredDocuments": [
+          "ఆధార్ కార్డు",
+          "బ్యాంక్ పాస్ బుక్",
+          "ఆదాయ ధృవీకరణ పత్రం"
+        ],
+        "stepsToApply": [
+          "అధికారిక పోర్టల్ ని సందర్శించండి",
+          "ఆధార్ తో రిజిస్టర్ చేసుకోండి",
+          "దరఖాస్తు ఫారం నింపండి",
+          "పరిశీలన కోసం సమర్పించండి"
+        ]
+      },
+      "hi": {
+        "name": "Jan Dhan Yojana (हिंदी)",
+        "description": "Jan Dhan Yojana के लिए विवरण",
+        "benefit": "Jan Dhan Yojana के लाभ",
+        "requiredDocuments": [
+          "आधार कार्ड",
+          "बैंक पासबुक",
+          "आय प्रमाण पत्र"
+        ],
+        "stepsToApply": [
+          "आधिकारिक पोर्टल पर जाएं",
+          "आधार के साथ पंजीकरण करें",
+          "आवेदन पत्र भरें",
+          "सत्यापन के लिए जमा करें"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pm_vishwakarma",
+    "category": "Business",
+    "state": "All",
+    "schemeType": "Central",
+    "officialWebsite": "https://example.gov.in/pm_vishwakarma",
+    "helplineNumber": "1800-111-1008",
+    "applicationScreenshots": [
+      "https://placehold.co/400x600?text=App+Screen+1",
+      "https://placehold.co/400x600?text=App+Screen+2"
+    ],
+    "eligibility": {
+      "maxIncome": 500000
+    },
+    "translations": {
+      "en": {
+        "name": "PM Vishwakarma",
+        "description": "Description for PM Vishwakarma (Central Scheme)",
+        "benefit": "Benefit details for PM Vishwakarma",
+        "requiredDocuments": [
+          "Aadhaar Card",
+          "Bank Passbook",
+          "Income Certificate"
+        ],
+        "stepsToApply": [
+          "Visit the official portal",
+          "Register with Aadhaar",
+          "Fill the application form",
+          "Submit for verification"
+        ]
+      },
+      "te": {
+        "name": "PM Vishwakarma (తెలుగు)",
+        "description": "PM Vishwakarma కోసం వివరణ",
+        "benefit": "PM Vishwakarma ప్రయోజనాలు",
+        "requiredDocuments": [
+          "ఆధార్ కార్డు",
+          "బ్యాంక్ పాస్ బుక్",
+          "ఆదాయ ధృవీకరణ పత్రం"
+        ],
+        "stepsToApply": [
+          "అధికారిక పోర్టల్ ని సందర్శించండి",
+          "ఆధార్ తో రిజిస్టర్ చేసుకోండి",
+          "దరఖాస్తు ఫారం నింపండి",
+          "పరిశీలన కోసం సమర్పించండి"
+        ]
+      },
+      "hi": {
+        "name": "PM Vishwakarma (हिंदी)",
+        "description": "PM Vishwakarma के लिए विवरण",
+        "benefit": "PM Vishwakarma के लाभ",
+        "requiredDocuments": [
+          "आधार कार्ड",
+          "बैंक पासबुक",
+          "आय प्रमाण पत्र"
+        ],
+        "stepsToApply": [
+          "आधिकारिक पोर्टल पर जाएं",
+          "आधार के साथ पंजीकरण करें",
+          "आवेदन पत्र भरें",
+          "सत्यापन के लिए जमा करें"
+        ]
+      }
+    }
+  },
+  {
+    "id": "national_scholarship",
+    "category": "Education",
+    "state": "All",
+    "schemeType": "Central",
+    "officialWebsite": "https://example.gov.in/national_scholarship",
+    "helplineNumber": "1800-111-1009",
+    "applicationScreenshots": [
+      "https://placehold.co/400x600?text=App+Screen+1",
+      "https://placehold.co/400x600?text=App+Screen+2"
+    ],
+    "eligibility": {
+      "maxIncome": 500000,
+      "isStudent": true
+    },
+    "translations": {
+      "en": {
+        "name": "National Scholarship Schemes",
+        "description": "Description for National Scholarship Schemes (Central Scheme)",
+        "benefit": "Benefit details for National Scholarship Schemes",
+        "requiredDocuments": [
+          "Aadhaar Card",
+          "Bank Passbook",
+          "Income Certificate"
+        ],
+        "stepsToApply": [
+          "Visit the official portal",
+          "Register with Aadhaar",
+          "Fill the application form",
+          "Submit for verification"
+        ]
+      },
+      "te": {
+        "name": "National Scholarship Schemes (తెలుగు)",
+        "description": "National Scholarship Schemes కోసం వివరణ",
+        "benefit": "National Scholarship Schemes ప్రయోజనాలు",
+        "requiredDocuments": [
+          "ఆధార్ కార్డు",
+          "బ్యాంక్ పాస్ బుక్",
+          "ఆదాయ ధృవీకరణ పత్రం"
+        ],
+        "stepsToApply": [
+          "అధికారిక పోర్టల్ ని సందర్శించండి",
+          "ఆధార్ తో రిజిస్టర్ చేసుకోండి",
+          "దరఖాస్తు ఫారం నింపండి",
+          "పరిశీలన కోసం సమర్పించండి"
+        ]
+      },
+      "hi": {
+        "name": "National Scholarship Schemes (हिंदी)",
+        "description": "National Scholarship Schemes के लिए विवरण",
+        "benefit": "National Scholarship Schemes के लाभ",
+        "requiredDocuments": [
+          "आधार कार्ड",
+          "बैंक पासबुक",
+          "आय प्रमाण पत्र"
+        ],
+        "stepsToApply": [
+          "आधिकारिक पोर्टल पर जाएं",
+          "आधार के साथ पंजीकरण करें",
+          "आवेदन पत्र भरें",
+          "सत्यापन के लिए जमा करें"
+        ]
+      }
+    }
+  },
+  {
+    "id": "rythu_bandhu",
+    "category": "Agriculture",
+    "state": "Telangana",
+    "schemeType": "State",
+    "officialWebsite": "https://example.gov.in/rythu_bandhu",
+    "helplineNumber": "1800-111-1010",
+    "applicationScreenshots": [
+      "https://placehold.co/400x600?text=App+Screen+1",
+      "https://placehold.co/400x600?text=App+Screen+2"
+    ],
+    "eligibility": {
+      "maxIncome": 500000,
+      "isFarmer": true
+    },
+    "translations": {
+      "en": {
+        "name": "Rythu Bandhu",
+        "description": "Description for Rythu Bandhu (State Scheme)",
+        "benefit": "Benefit details for Rythu Bandhu",
+        "requiredDocuments": [
+          "Aadhaar Card",
+          "Bank Passbook",
+          "Income Certificate"
+        ],
+        "stepsToApply": [
+          "Visit the official portal",
+          "Register with Aadhaar",
+          "Fill the application form",
+          "Submit for verification"
+        ]
+      },
+      "te": {
+        "name": "Rythu Bandhu (తెలుగు)",
+        "description": "Rythu Bandhu కోసం వివరణ",
+        "benefit": "Rythu Bandhu ప్రయోజనాలు",
+        "requiredDocuments": [
+          "ఆధార్ కార్డు",
+          "బ్యాంక్ పాస్ బుక్",
+          "ఆదాయ ధృవీకరణ పత్రం"
+        ],
+        "stepsToApply": [
+          "అధికారిక పోర్టల్ ని సందర్శించండి",
+          "ఆధార్ తో రిజిస్టర్ చేసుకోండి",
+          "దరఖాస్తు ఫారం నింపండి",
+          "పరిశీలన కోసం సమర్పించండి"
+        ]
+      },
+      "hi": {
+        "name": "Rythu Bandhu (हिंदी)",
+        "description": "Rythu Bandhu के लिए विवरण",
+        "benefit": "Rythu Bandhu के लाभ",
+        "requiredDocuments": [
+          "आधार कार्ड",
+          "बैंक पासबुक",
+          "आय प्रमाण पत्र"
+        ],
+        "stepsToApply": [
+          "आधिकारिक पोर्टल पर जाएं",
+          "आधार के साथ पंजीकरण करें",
+          "आवेदन पत्र भरें",
+          "सत्यापन के लिए जमा करें"
+        ]
+      }
+    }
+  },
+  {
+    "id": "rythu_bima",
+    "category": "Agriculture",
+    "state": "Telangana",
+    "schemeType": "State",
+    "officialWebsite": "https://example.gov.in/rythu_bima",
+    "helplineNumber": "1800-111-1011",
+    "applicationScreenshots": [
+      "https://placehold.co/400x600?text=App+Screen+1",
+      "https://placehold.co/400x600?text=App+Screen+2"
+    ],
+    "eligibility": {
+      "maxIncome": 500000,
+      "isFarmer": true
+    },
+    "translations": {
+      "en": {
+        "name": "Rythu Bima",
+        "description": "Description for Rythu Bima (State Scheme)",
+        "benefit": "Benefit details for Rythu Bima",
+        "requiredDocuments": [
+          "Aadhaar Card",
+          "Bank Passbook",
+          "Income Certificate"
+        ],
+        "stepsToApply": [
+          "Visit the official portal",
+          "Register with Aadhaar",
+          "Fill the application form",
+          "Submit for verification"
+        ]
+      },
+      "te": {
+        "name": "Rythu Bima (తెలుగు)",
+        "description": "Rythu Bima కోసం వివరణ",
+        "benefit": "Rythu Bima ప్రయోజనాలు",
+        "requiredDocuments": [
+          "ఆధార్ కార్డు",
+          "బ్యాంక్ పాస్ బుక్",
+          "ఆదాయ ధృవీకరణ పత్రం"
+        ],
+        "stepsToApply": [
+          "అధికారిక పోర్టల్ ని సందర్శించండి",
+          "ఆధార్ తో రిజిస్టర్ చేసుకోండి",
+          "దరఖాస్తు ఫారం నింపండి",
+          "పరిశీలన కోసం సమర్పించండి"
+        ]
+      },
+      "hi": {
+        "name": "Rythu Bima (हिंदी)",
+        "description": "Rythu Bima के लिए विवरण",
+        "benefit": "Rythu Bima के लाभ",
+        "requiredDocuments": [
+          "आधार कार्ड",
+          "बैंक पासबुक",
+          "आय प्रमाण पत्र"
+        ],
+        "stepsToApply": [
+          "आधिकारिक पोर्टल पर जाएं",
+          "आधार के साथ पंजीकरण करें",
+          "आवेदन पत्र भरें",
+          "सत्यापन के लिए जमा करें"
+        ]
+      }
+    }
+  },
+  {
+    "id": "kalyana_lakshmi",
+    "category": "Women & Children",
+    "state": "Telangana",
+    "schemeType": "State",
+    "officialWebsite": "https://example.gov.in/kalyana_lakshmi",
+    "helplineNumber": "1800-111-1012",
+    "applicationScreenshots": [
+      "https://placehold.co/400x600?text=App+Screen+1",
+      "https://placehold.co/400x600?text=App+Screen+2"
+    ],
+    "eligibility": {
+      "maxIncome": 500000
+    },
+    "translations": {
+      "en": {
+        "name": "Kalyana Lakshmi",
+        "description": "Description for Kalyana Lakshmi (State Scheme)",
+        "benefit": "Benefit details for Kalyana Lakshmi",
+        "requiredDocuments": [
+          "Aadhaar Card",
+          "Bank Passbook",
+          "Income Certificate"
+        ],
+        "stepsToApply": [
+          "Visit the official portal",
+          "Register with Aadhaar",
+          "Fill the application form",
+          "Submit for verification"
+        ]
+      },
+      "te": {
+        "name": "Kalyana Lakshmi (తెలుగు)",
+        "description": "Kalyana Lakshmi కోసం వివరణ",
+        "benefit": "Kalyana Lakshmi ప్రయోజనాలు",
+        "requiredDocuments": [
+          "ఆధార్ కార్డు",
+          "బ్యాంక్ పాస్ బుక్",
+          "ఆదాయ ధృవీకరణ పత్రం"
+        ],
+        "stepsToApply": [
+          "అధికారిక పోర్టల్ ని సందర్శించండి",
+          "ఆధార్ తో రిజిస్టర్ చేసుకోండి",
+          "దరఖాస్తు ఫారం నింపండి",
+          "పరిశీలన కోసం సమర్పించండి"
+        ]
+      },
+      "hi": {
+        "name": "Kalyana Lakshmi (हिंदी)",
+        "description": "Kalyana Lakshmi के लिए विवरण",
+        "benefit": "Kalyana Lakshmi के लाभ",
+        "requiredDocuments": [
+          "आधार कार्ड",
+          "बैंक पासबुक",
+          "आय प्रमाण पत्र"
+        ],
+        "stepsToApply": [
+          "आधिकारिक पोर्टल पर जाएं",
+          "आधार के साथ पंजीकरण करें",
+          "आवेदन पत्र भरें",
+          "सत्यापन के लिए जमा करें"
+        ]
+      }
+    }
+  },
+  {
+    "id": "shaadi_mubarak",
+    "category": "Women & Children",
+    "state": "Telangana",
+    "schemeType": "State",
+    "officialWebsite": "https://example.gov.in/shaadi_mubarak",
+    "helplineNumber": "1800-111-1013",
+    "applicationScreenshots": [
+      "https://placehold.co/400x600?text=App+Screen+1",
+      "https://placehold.co/400x600?text=App+Screen+2"
+    ],
+    "eligibility": {
+      "maxIncome": 500000
+    },
+    "translations": {
+      "en": {
+        "name": "Shaadi Mubarak",
+        "description": "Description for Shaadi Mubarak (State Scheme)",
+        "benefit": "Benefit details for Shaadi Mubarak",
+        "requiredDocuments": [
+          "Aadhaar Card",
+          "Bank Passbook",
+          "Income Certificate"
+        ],
+        "stepsToApply": [
+          "Visit the official portal",
+          "Register with Aadhaar",
+          "Fill the application form",
+          "Submit for verification"
+        ]
+      },
+      "te": {
+        "name": "Shaadi Mubarak (తెలుగు)",
+        "description": "Shaadi Mubarak కోసం వివరణ",
+        "benefit": "Shaadi Mubarak ప్రయోజనాలు",
+        "requiredDocuments": [
+          "ఆధార్ కార్డు",
+          "బ్యాంక్ పాస్ బుక్",
+          "ఆదాయ ధృవీకరణ పత్రం"
+        ],
+        "stepsToApply": [
+          "అధికారిక పోర్టల్ ని సందర్శించండి",
+          "ఆధార్ తో రిజిస్టర్ చేసుకోండి",
+          "దరఖాస్తు ఫారం నింపండి",
+          "పరిశీలన కోసం సమర్పించండి"
+        ]
+      },
+      "hi": {
+        "name": "Shaadi Mubarak (हिंदी)",
+        "description": "Shaadi Mubarak के लिए विवरण",
+        "benefit": "Shaadi Mubarak के लाभ",
+        "requiredDocuments": [
+          "आधार कार्ड",
+          "बैंक पासबुक",
+          "आय प्रमाण पत्र"
+        ],
+        "stepsToApply": [
+          "आधिकारिक पोर्टल पर जाएं",
+          "आधार के साथ पंजीकरण करें",
+          "आवेदन पत्र भरें",
+          "सत्यापन के लिए जमा करें"
+        ]
+      }
+    }
+  },
+  {
+    "id": "gruha_lakshmi",
+    "category": "Housing",
+    "state": "Telangana",
+    "schemeType": "State",
+    "officialWebsite": "https://example.gov.in/gruha_lakshmi",
+    "helplineNumber": "1800-111-1014",
+    "applicationScreenshots": [
+      "https://placehold.co/400x600?text=App+Screen+1",
+      "https://placehold.co/400x600?text=App+Screen+2"
+    ],
+    "eligibility": {
+      "maxIncome": 200000
+    },
+    "translations": {
+      "en": {
+        "name": "Gruha Lakshmi",
+        "description": "Description for Gruha Lakshmi (State Scheme)",
+        "benefit": "Benefit details for Gruha Lakshmi",
+        "requiredDocuments": [
+          "Aadhaar Card",
+          "Bank Passbook",
+          "Income Certificate"
+        ],
+        "stepsToApply": [
+          "Visit the official portal",
+          "Register with Aadhaar",
+          "Fill the application form",
+          "Submit for verification"
+        ]
+      },
+      "te": {
+        "name": "Gruha Lakshmi (తెలుగు)",
+        "description": "Gruha Lakshmi కోసం వివరణ",
+        "benefit": "Gruha Lakshmi ప్రయోజనాలు",
+        "requiredDocuments": [
+          "ఆధార్ కార్డు",
+          "బ్యాంక్ పాస్ బుక్",
+          "ఆదాయ ధృవీకరణ పత్రం"
+        ],
+        "stepsToApply": [
+          "అధికారిక పోర్టల్ ని సందర్శించండి",
+          "ఆధార్ తో రిజిస్టర్ చేసుకోండి",
+          "దరఖాస్తు ఫారం నింపండి",
+          "పరిశీలన కోసం సమర్పించండి"
+        ]
+      },
+      "hi": {
+        "name": "Gruha Lakshmi (हिंदी)",
+        "description": "Gruha Lakshmi के लिए विवरण",
+        "benefit": "Gruha Lakshmi के लाभ",
+        "requiredDocuments": [
+          "आधार कार्ड",
+          "बैंक पासबुक",
+          "आय प्रमाण पत्र"
+        ],
+        "stepsToApply": [
+          "आधिकारिक पोर्टल पर जाएं",
+          "आधार के साथ पंजीकरण करें",
+          "आवेदन पत्र भरें",
+          "सत्यापन के लिए जमा करें"
+        ]
+      }
+    }
+  },
+  {
+    "id": "aasara_pensions",
+    "category": "Finance",
+    "state": "Telangana",
+    "schemeType": "State",
+    "officialWebsite": "https://example.gov.in/aasara_pensions",
+    "helplineNumber": "1800-111-1015",
+    "applicationScreenshots": [
+      "https://placehold.co/400x600?text=App+Screen+1",
+      "https://placehold.co/400x600?text=App+Screen+2"
+    ],
+    "eligibility": {
+      "maxIncome": 500000
+    },
+    "translations": {
+      "en": {
+        "name": "Aasara Pensions",
+        "description": "Description for Aasara Pensions (State Scheme)",
+        "benefit": "Benefit details for Aasara Pensions",
+        "requiredDocuments": [
+          "Aadhaar Card",
+          "Bank Passbook",
+          "Income Certificate"
+        ],
+        "stepsToApply": [
+          "Visit the official portal",
+          "Register with Aadhaar",
+          "Fill the application form",
+          "Submit for verification"
+        ]
+      },
+      "te": {
+        "name": "Aasara Pensions (తెలుగు)",
+        "description": "Aasara Pensions కోసం వివరణ",
+        "benefit": "Aasara Pensions ప్రయోజనాలు",
+        "requiredDocuments": [
+          "ఆధార్ కార్డు",
+          "బ్యాంక్ పాస్ బుక్",
+          "ఆదాయ ధృవీకరణ పత్రం"
+        ],
+        "stepsToApply": [
+          "అధికారిక పోర్టల్ ని సందర్శించండి",
+          "ఆధార్ తో రిజిస్టర్ చేసుకోండి",
+          "దరఖాస్తు ఫారం నింపండి",
+          "పరిశీలన కోసం సమర్పించండి"
+        ]
+      },
+      "hi": {
+        "name": "Aasara Pensions (हिंदी)",
+        "description": "Aasara Pensions के लिए विवरण",
+        "benefit": "Aasara Pensions के लाभ",
+        "requiredDocuments": [
+          "आधार कार्ड",
+          "बैंक पासबुक",
+          "आय प्रमाण पत्र"
+        ],
+        "stepsToApply": [
+          "आधिकारिक पोर्टल पर जाएं",
+          "आधार के साथ पंजीकरण करें",
+          "आवेदन पत्र भरें",
+          "सत्यापन के लिए जमा करें"
+        ]
+      }
+    }
+  },
+  {
+    "id": "indiramma_housing",
+    "category": "Housing",
+    "state": "Telangana",
+    "schemeType": "State",
+    "officialWebsite": "https://example.gov.in/indiramma_housing",
+    "helplineNumber": "1800-111-1016",
+    "applicationScreenshots": [
+      "https://placehold.co/400x600?text=App+Screen+1",
+      "https://placehold.co/400x600?text=App+Screen+2"
+    ],
+    "eligibility": {
+      "maxIncome": 200000
+    },
+    "translations": {
+      "en": {
+        "name": "Indiramma Housing",
+        "description": "Description for Indiramma Housing (State Scheme)",
+        "benefit": "Benefit details for Indiramma Housing",
+        "requiredDocuments": [
+          "Aadhaar Card",
+          "Bank Passbook",
+          "Income Certificate"
+        ],
+        "stepsToApply": [
+          "Visit the official portal",
+          "Register with Aadhaar",
+          "Fill the application form",
+          "Submit for verification"
+        ]
+      },
+      "te": {
+        "name": "Indiramma Housing (తెలుగు)",
+        "description": "Indiramma Housing కోసం వివరణ",
+        "benefit": "Indiramma Housing ప్రయోజనాలు",
+        "requiredDocuments": [
+          "ఆధార్ కార్డు",
+          "బ్యాంక్ పాస్ బుక్",
+          "ఆదాయ ధృవీకరణ పత్రం"
+        ],
+        "stepsToApply": [
+          "అధికారిక పోర్టల్ ని సందర్శించండి",
+          "ఆధార్ తో రిజిస్టర్ చేసుకోండి",
+          "దరఖాస్తు ఫారం నింపండి",
+          "పరిశీలన కోసం సమర్పించండి"
+        ]
+      },
+      "hi": {
+        "name": "Indiramma Housing (हिंदी)",
+        "description": "Indiramma Housing के लिए विवरण",
+        "benefit": "Indiramma Housing के लाभ",
+        "requiredDocuments": [
+          "आधार कार्ड",
+          "बैंक पासबुक",
+          "आय प्रमाण पत्र"
+        ],
+        "stepsToApply": [
+          "आधिकारिक पोर्टल पर जाएं",
+          "आधार के साथ पंजीकरण करें",
+          "आवेदन पत्र भरें",
+          "सत्यापन के लिए जमा करें"
+        ]
+      }
+    }
+  },
+  {
+    "id": "rajiv_yuva_vikasam",
+    "category": "Education",
+    "state": "Telangana",
+    "schemeType": "State",
+    "officialWebsite": "https://example.gov.in/rajiv_yuva_vikasam",
+    "helplineNumber": "1800-111-1017",
+    "applicationScreenshots": [
+      "https://placehold.co/400x600?text=App+Screen+1",
+      "https://placehold.co/400x600?text=App+Screen+2"
+    ],
+    "eligibility": {
+      "maxIncome": 500000,
+      "isStudent": true
+    },
+    "translations": {
+      "en": {
+        "name": "Rajiv Yuva Vikasam",
+        "description": "Description for Rajiv Yuva Vikasam (State Scheme)",
+        "benefit": "Benefit details for Rajiv Yuva Vikasam",
+        "requiredDocuments": [
+          "Aadhaar Card",
+          "Bank Passbook",
+          "Income Certificate"
+        ],
+        "stepsToApply": [
+          "Visit the official portal",
+          "Register with Aadhaar",
+          "Fill the application form",
+          "Submit for verification"
+        ]
+      },
+      "te": {
+        "name": "Rajiv Yuva Vikasam (తెలుగు)",
+        "description": "Rajiv Yuva Vikasam కోసం వివరణ",
+        "benefit": "Rajiv Yuva Vikasam ప్రయోజనాలు",
+        "requiredDocuments": [
+          "ఆధార్ కార్డు",
+          "బ్యాంక్ పాస్ బుక్",
+          "ఆదాయ ధృవీకరణ పత్రం"
+        ],
+        "stepsToApply": [
+          "అధికారిక పోర్టల్ ని సందర్శించండి",
+          "ఆధార్ తో రిజిస్టర్ చేసుకోండి",
+          "దరఖాస్తు ఫారం నింపండి",
+          "పరిశీలన కోసం సమర్పించండి"
+        ]
+      },
+      "hi": {
+        "name": "Rajiv Yuva Vikasam (हिंदी)",
+        "description": "Rajiv Yuva Vikasam के लिए विवरण",
+        "benefit": "Rajiv Yuva Vikasam के लाभ",
+        "requiredDocuments": [
+          "आधार कार्ड",
+          "बैंक पासबुक",
+          "आय प्रमाण पत्र"
+        ],
+        "stepsToApply": [
+          "आधिकारिक पोर्टल पर जाएं",
+          "आधार के साथ पंजीकरण करें",
+          "आवेदन पत्र भरें",
+          "सत्यापन के लिए जमा करें"
+        ]
+      }
+    }
+  },
+  {
+    "id": "amma_vodi",
+    "category": "Education",
+    "state": "Andhra Pradesh",
+    "schemeType": "State",
+    "officialWebsite": "https://example.gov.in/amma_vodi",
+    "helplineNumber": "1800-111-1018",
+    "applicationScreenshots": [
+      "https://placehold.co/400x600?text=App+Screen+1",
+      "https://placehold.co/400x600?text=App+Screen+2"
+    ],
+    "eligibility": {
+      "maxIncome": 500000,
+      "isStudent": true
+    },
+    "translations": {
+      "en": {
+        "name": "Amma Vodi",
+        "description": "Description for Amma Vodi (State Scheme)",
+        "benefit": "Benefit details for Amma Vodi",
+        "requiredDocuments": [
+          "Aadhaar Card",
+          "Bank Passbook",
+          "Income Certificate"
+        ],
+        "stepsToApply": [
+          "Visit the official portal",
+          "Register with Aadhaar",
+          "Fill the application form",
+          "Submit for verification"
+        ]
+      },
+      "te": {
+        "name": "Amma Vodi (తెలుగు)",
+        "description": "Amma Vodi కోసం వివరణ",
+        "benefit": "Amma Vodi ప్రయోజనాలు",
+        "requiredDocuments": [
+          "ఆధార్ కార్డు",
+          "బ్యాంక్ పాస్ బుక్",
+          "ఆదాయ ధృవీకరణ పత్రం"
+        ],
+        "stepsToApply": [
+          "అధికారిక పోర్టల్ ని సందర్శించండి",
+          "ఆధార్ తో రిజిస్టర్ చేసుకోండి",
+          "దరఖాస్తు ఫారం నింపండి",
+          "పరిశీలన కోసం సమర్పించండి"
+        ]
+      },
+      "hi": {
+        "name": "Amma Vodi (हिंदी)",
+        "description": "Amma Vodi के लिए विवरण",
+        "benefit": "Amma Vodi के लाभ",
+        "requiredDocuments": [
+          "आधार कार्ड",
+          "बैंक पासबुक",
+          "आय प्रमाण पत्र"
+        ],
+        "stepsToApply": [
+          "आधिकारिक पोर्टल पर जाएं",
+          "आधार के साथ पंजीकरण करें",
+          "आवेदन पत्र भरें",
+          "सत्यापन के लिए जमा करें"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ysr_rythu_bharosa",
+    "category": "Agriculture",
+    "state": "Andhra Pradesh",
+    "schemeType": "State",
+    "officialWebsite": "https://example.gov.in/ysr_rythu_bharosa",
+    "helplineNumber": "1800-111-1019",
+    "applicationScreenshots": [
+      "https://placehold.co/400x600?text=App+Screen+1",
+      "https://placehold.co/400x600?text=App+Screen+2"
+    ],
+    "eligibility": {
+      "maxIncome": 500000,
+      "isFarmer": true
+    },
+    "translations": {
+      "en": {
+        "name": "YSR Rythu Bharosa",
+        "description": "Description for YSR Rythu Bharosa (State Scheme)",
+        "benefit": "Benefit details for YSR Rythu Bharosa",
+        "requiredDocuments": [
+          "Aadhaar Card",
+          "Bank Passbook",
+          "Income Certificate"
+        ],
+        "stepsToApply": [
+          "Visit the official portal",
+          "Register with Aadhaar",
+          "Fill the application form",
+          "Submit for verification"
+        ]
+      },
+      "te": {
+        "name": "YSR Rythu Bharosa (తెలుగు)",
+        "description": "YSR Rythu Bharosa కోసం వివరణ",
+        "benefit": "YSR Rythu Bharosa ప్రయోజనాలు",
+        "requiredDocuments": [
+          "ఆధార్ కార్డు",
+          "బ్యాంక్ పాస్ బుక్",
+          "ఆదాయ ధృవీకరణ పత్రం"
+        ],
+        "stepsToApply": [
+          "అధికారిక పోర్టల్ ని సందర్శించండి",
+          "ఆధార్ తో రిజిస్టర్ చేసుకోండి",
+          "దరఖాస్తు ఫారం నింపండి",
+          "పరిశీలన కోసం సమర్పించండి"
+        ]
+      },
+      "hi": {
+        "name": "YSR Rythu Bharosa (हिंदी)",
+        "description": "YSR Rythu Bharosa के लिए विवरण",
+        "benefit": "YSR Rythu Bharosa के लाभ",
+        "requiredDocuments": [
+          "आधार कार्ड",
+          "बैंक पासबुक",
+          "आय प्रमाण पत्र"
+        ],
+        "stepsToApply": [
+          "आधिकारिक पोर्टल पर जाएं",
+          "आधार के साथ पंजीकरण करें",
+          "आवेदन पत्र भरें",
+          "सत्यापन के लिए जमा करें"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ysr_cheyutha",
+    "category": "Women & Children",
+    "state": "Andhra Pradesh",
+    "schemeType": "State",
+    "officialWebsite": "https://example.gov.in/ysr_cheyutha",
+    "helplineNumber": "1800-111-1020",
+    "applicationScreenshots": [
+      "https://placehold.co/400x600?text=App+Screen+1",
+      "https://placehold.co/400x600?text=App+Screen+2"
+    ],
+    "eligibility": {
+      "maxIncome": 500000
+    },
+    "translations": {
+      "en": {
+        "name": "YSR Cheyutha",
+        "description": "Description for YSR Cheyutha (State Scheme)",
+        "benefit": "Benefit details for YSR Cheyutha",
+        "requiredDocuments": [
+          "Aadhaar Card",
+          "Bank Passbook",
+          "Income Certificate"
+        ],
+        "stepsToApply": [
+          "Visit the official portal",
+          "Register with Aadhaar",
+          "Fill the application form",
+          "Submit for verification"
+        ]
+      },
+      "te": {
+        "name": "YSR Cheyutha (తెలుగు)",
+        "description": "YSR Cheyutha కోసం వివరణ",
+        "benefit": "YSR Cheyutha ప్రయోజనాలు",
+        "requiredDocuments": [
+          "ఆధార్ కార్డు",
+          "బ్యాంక్ పాస్ బుక్",
+          "ఆదాయ ధృవీకరణ పత్రం"
+        ],
+        "stepsToApply": [
+          "అధికారిక పోర్టల్ ని సందర్శించండి",
+          "ఆధార్ తో రిజిస్టర్ చేసుకోండి",
+          "దరఖాస్తు ఫారం నింపండి",
+          "పరిశీలన కోసం సమర్పించండి"
+        ]
+      },
+      "hi": {
+        "name": "YSR Cheyutha (हिंदी)",
+        "description": "YSR Cheyutha के लिए विवरण",
+        "benefit": "YSR Cheyutha के लाभ",
+        "requiredDocuments": [
+          "आधार कार्ड",
+          "बैंक पासबुक",
+          "आय प्रमाण पत्र"
+        ],
+        "stepsToApply": [
+          "आधिकारिक पोर्टल पर जाएं",
+          "आधार के साथ पंजीकरण करें",
+          "आवेदन पत्र भरें",
+          "सत्यापन के लिए जमा करें"
+        ]
+      }
+    }
+  },
+  {
+    "id": "jagananna_vidya_deevena",
+    "category": "Education",
+    "state": "Andhra Pradesh",
+    "schemeType": "State",
+    "officialWebsite": "https://example.gov.in/jagananna_vidya_deevena",
+    "helplineNumber": "1800-111-1021",
+    "applicationScreenshots": [
+      "https://placehold.co/400x600?text=App+Screen+1",
+      "https://placehold.co/400x600?text=App+Screen+2"
+    ],
+    "eligibility": {
+      "maxIncome": 500000,
+      "isStudent": true
+    },
+    "translations": {
+      "en": {
+        "name": "Jagananna Vidya Deevena",
+        "description": "Description for Jagananna Vidya Deevena (State Scheme)",
+        "benefit": "Benefit details for Jagananna Vidya Deevena",
+        "requiredDocuments": [
+          "Aadhaar Card",
+          "Bank Passbook",
+          "Income Certificate"
+        ],
+        "stepsToApply": [
+          "Visit the official portal",
+          "Register with Aadhaar",
+          "Fill the application form",
+          "Submit for verification"
+        ]
+      },
+      "te": {
+        "name": "Jagananna Vidya Deevena (తెలుగు)",
+        "description": "Jagananna Vidya Deevena కోసం వివరణ",
+        "benefit": "Jagananna Vidya Deevena ప్రయోజనాలు",
+        "requiredDocuments": [
+          "ఆధార్ కార్డు",
+          "బ్యాంక్ పాస్ బుక్",
+          "ఆదాయ ధృవీకరణ పత్రం"
+        ],
+        "stepsToApply": [
+          "అధికారిక పోర్టల్ ని సందర్శించండి",
+          "ఆధార్ తో రిజిస్టర్ చేసుకోండి",
+          "దరఖాస్తు ఫారం నింపండి",
+          "పరిశీలన కోసం సమర్పించండి"
+        ]
+      },
+      "hi": {
+        "name": "Jagananna Vidya Deevena (हिंदी)",
+        "description": "Jagananna Vidya Deevena के लिए विवरण",
+        "benefit": "Jagananna Vidya Deevena के लाभ",
+        "requiredDocuments": [
+          "आधार कार्ड",
+          "बैंक पासबुक",
+          "आय प्रमाण पत्र"
+        ],
+        "stepsToApply": [
+          "आधिकारिक पोर्टल पर जाएं",
+          "आधार के साथ पंजीकरण करें",
+          "आवेदन पत्र भरें",
+          "सत्यापन के लिए जमा करें"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ysr_pension_kanuka",
+    "category": "Finance",
+    "state": "Andhra Pradesh",
+    "schemeType": "State",
+    "officialWebsite": "https://example.gov.in/ysr_pension_kanuka",
+    "helplineNumber": "1800-111-1022",
+    "applicationScreenshots": [
+      "https://placehold.co/400x600?text=App+Screen+1",
+      "https://placehold.co/400x600?text=App+Screen+2"
+    ],
+    "eligibility": {
+      "maxIncome": 500000
+    },
+    "translations": {
+      "en": {
+        "name": "YSR Pension Kanuka",
+        "description": "Description for YSR Pension Kanuka (State Scheme)",
+        "benefit": "Benefit details for YSR Pension Kanuka",
+        "requiredDocuments": [
+          "Aadhaar Card",
+          "Bank Passbook",
+          "Income Certificate"
+        ],
+        "stepsToApply": [
+          "Visit the official portal",
+          "Register with Aadhaar",
+          "Fill the application form",
+          "Submit for verification"
+        ]
+      },
+      "te": {
+        "name": "YSR Pension Kanuka (తెలుగు)",
+        "description": "YSR Pension Kanuka కోసం వివరణ",
+        "benefit": "YSR Pension Kanuka ప్రయోజనాలు",
+        "requiredDocuments": [
+          "ఆధార్ కార్డు",
+          "బ్యాంక్ పాస్ బుక్",
+          "ఆదాయ ధృవీకరణ పత్రం"
+        ],
+        "stepsToApply": [
+          "అధికారిక పోర్టల్ ని సందర్శించండి",
+          "ఆధార్ తో రిజిస్టర్ చేసుకోండి",
+          "దరఖాస్తు ఫారం నింపండి",
+          "పరిశీలన కోసం సమర్పించండి"
+        ]
+      },
+      "hi": {
+        "name": "YSR Pension Kanuka (हिंदी)",
+        "description": "YSR Pension Kanuka के लिए विवरण",
+        "benefit": "YSR Pension Kanuka के लाभ",
+        "requiredDocuments": [
+          "आधार कार्ड",
+          "बैंक पासबुक",
+          "आय प्रमाण पत्र"
+        ],
+        "stepsToApply": [
+          "आधिकारिक पोर्टल पर जाएं",
+          "आधार के साथ पंजीकरण करें",
+          "आवेदन पत्र भरें",
+          "सत्यापन के लिए जमा करें"
+        ]
+      }
+    }
+  }
+]

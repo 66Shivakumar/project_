@@ -1,0 +1,540 @@
+/* Grama Sahayak Green & White High-Contrast Theme (Mobile-First Viewport) */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap');
+
+:root {
+  --bg-app: #eef7f2;          /* Light green-tinted background for desktop layout */
+  --bg-mobile: #ffffff;       /* Pure white page background */
+  
+  --primary-color: #15803d;   /* Forest green for key UI elements & headers */
+  --primary-hover: #166534;
+  --primary-light: #f0fdf4;   /* Very light green for cards and accents */
+  
+  --border-color: #bbf7d0;    /* Light green borders */
+  --border-active: #15803d;   /* High-contrast border for selected elements */
+  
+  --text-main: #1b2a22;       /* Very dark green-gray for highly readable text */
+  --text-muted: #4b5d53;
+  --text-white: #ffffff;
+  
+  --accent-orange: #c2410c;   /* High contrast secondary accent (dark orange) */
+  --accent-orange-light: #fff7ed;
+  
+  --font-family: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-app);
+  color: var(--text-main);
+  font-family: var(--font-family);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* 
+ * MOBILE-FIRST VIEWPORT WRAPPER
+ * Constrains the layout to exactly 480px width on desktop (resembling a phone)
+ * and flows full-screen on true mobile devices.
+ * Uses scrollbar-gutter: stable to prevent scrollbar layout shifts.
+ */
+.mobile-wrapper {
+  background-color: var(--bg-mobile);
+  width: 480px;               /* Fixed width on desktop */
+  height: 100vh;              /* Fixed viewport height */
+  max-height: 100vh;          /* Limit height to prevent window scrolling */
+  box-shadow: 0 0 20px rgba(21, 128, 61, 0.1);
+  display: flex;
+  flex-direction: column;
+  border-left: 1px solid rgba(21, 128, 61, 0.1);
+  border-right: 1px solid rgba(21, 128, 61, 0.1);
+  position: relative;
+  overflow: hidden;           /* Lock main container from scrolling */
+}
+
+@media (max-width: 480px) {
+  .mobile-wrapper {
+    width: 100vw;
+    height: 100vh;
+    border-left: none;
+    border-right: none;
+  }
+}
+
+/* Header bar - Fixed height to avoid shift */
+.app-header {
+  background-color: var(--primary-color);
+  color: var(--text-white);
+  padding: 0.85rem 1.25rem;
+  height: 3.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 3px solid var(--border-color);
+  flex-shrink: 0;             /* Do not let header shrink */
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--text-white);
+  text-decoration: none;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.brand svg {
+  fill: var(--text-white);
+  width: 1.75rem;
+  height: 1.75rem;
+}
+
+/* Scrollable Container spacing to lock layout dimensions */
+.content-container {
+  flex: 1;
+  padding: 1.25rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  overflow-y: auto;           /* Scroll inside this container only */
+  scrollbar-gutter: stable;   /* Reserve space for scrollbar to avoid shifts */
+}
+
+/* Typography */
+h1 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--primary-color);
+  line-height: 1.2;
+}
+
+h2 {
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: var(--text-main);
+  line-height: 1.3;
+}
+
+h3 {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+p {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: var(--text-muted);
+}
+
+/* Accessibility Buttons (Large Touch Targets, min 48px height) */
+.btn {
+  font-family: var(--font-family);
+  font-size: 1.1rem;
+  font-weight: 700;
+  padding: 0.85rem 1.5rem;
+  min-height: 48px;
+  border-radius: 0.5rem;
+  border: 2px solid transparent;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  transition: background-color 0.2s, border-color 0.2s;
+  width: 100%;
+}
+
+.btn-primary {
+  background-color: var(--primary-color);
+  color: var(--text-white);
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-hover);
+}
+
+.btn-secondary {
+  background-color: var(--text-white);
+  border-color: var(--primary-color);
+  color: var(--primary-color);
+}
+
+.btn-secondary:hover {
+  background-color: var(--primary-light);
+}
+
+.btn:disabled {
+  background-color: #e2e8f0;
+  border-color: #cbd5e1;
+  color: #94a3b8;
+  cursor: not-allowed;
+}
+
+/* Progress indicator bar */
+.progress-bar-container {
+  width: 100%;
+  background-color: #e2e8f0;
+  border-radius: 9999px;
+  height: 0.5rem;
+  margin-bottom: 0.25rem;
+  overflow: hidden;
+}
+
+.progress-bar-fill {
+  background-color: var(--primary-color);
+  height: 100%;
+  transition: width 0.3s ease-out;
+}
+
+/* Grid systems */
+.options-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  width: 100%;
+}
+
+/* Large selectable cards for options */
+.card-option {
+  background-color: var(--primary-light);
+  border: 2px solid var(--border-color);
+  color: var(--text-main);
+  border-radius: 0.5rem;
+  padding: 1rem;
+  text-align: left;
+  font-family: var(--font-family);
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  transition: border-color 0.2s, background-color 0.2s;
+}
+
+.card-option:hover {
+  background-color: #dcfce7;
+  border-color: #86efac;
+}
+
+.card-option.selected {
+  background-color: #dcfce7;
+  border-color: var(--border-active);
+  outline: 2px solid var(--border-active);
+}
+
+/* Keypad Grid for numerical inputs */
+.keypad-container {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  width: 100%;
+  max-width: 320px;
+  margin: 0 auto;
+}
+
+.keypad-display {
+  border: 2px solid var(--primary-color);
+  background-color: var(--primary-light);
+  border-radius: 0.5rem;
+  padding: 0.5rem 1rem;
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-align: center;
+  color: var(--primary-color);
+  min-height: 3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.keypad-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.4rem;
+}
+
+.keypad-btn {
+  background-color: var(--text-white);
+  border: 1px solid #cbd5e1;
+  color: var(--text-main);
+  border-radius: 0.5rem;
+  padding: 0.75rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+}
+
+.keypad-btn:active {
+  background-color: #f1f5f9;
+}
+
+.keypad-btn.action-clear {
+  color: var(--accent-orange);
+  background-color: var(--accent-orange-light);
+  border-color: #ffedd5;
+}
+
+.keypad-btn.action-delete {
+  color: #ef4444;
+  background-color: #fef2f2;
+  border-color: #fee2e2;
+}
+
+/* Page action bottom layout */
+.page-actions {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: auto;
+  padding-top: 1rem;
+  border-top: 1px solid #e2e8f0;
+  flex-shrink: 0;
+}
+
+/* Banners (GPS Suggestion, offline, etc.) */
+.status-banner {
+  padding: 0.65rem 0.85rem;
+  border-radius: 0.5rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  border: 1px solid transparent;
+  width: 100%;
+}
+
+.status-banner-loading {
+  background-color: #f1f5f9;
+  border-color: #cbd5e1;
+  color: #475569;
+}
+
+.status-banner-success {
+  background-color: #dcfce7;
+  border-color: #86efac;
+  color: var(--primary-color);
+}
+
+.status-banner-error {
+  background-color: #fef2f2;
+  border-color: #fee2e2;
+  color: #b91c1c;
+}
+
+/* Scheme recommendation card styling */
+.scheme-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.scheme-card {
+  border: 2px solid #e2e8f0;
+  border-radius: 0.5rem;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  background-color: var(--text-white);
+}
+
+.scheme-card:hover {
+  border-color: var(--border-color);
+}
+
+.scheme-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.scheme-category-badge {
+  background-color: var(--accent-orange-light);
+  border: 1px solid #ffedd5;
+  color: var(--accent-orange);
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.15rem 0.4rem;
+  border-radius: 4px;
+  text-transform: uppercase;
+}
+
+.scheme-benefit-box {
+  background-color: var(--primary-light);
+  border-left: 4px solid var(--primary-color);
+  padding: 0.5rem 0.75rem;
+  border-radius: 0 4px 4px 0;
+}
+
+.benefit-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: var(--primary-color);
+  margin-bottom: 0.15rem;
+}
+
+.benefit-value {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.scheme-reasons-list {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.scheme-reason-item {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.scheme-reason-item::before {
+  content: '✓';
+  color: var(--primary-color);
+  font-weight: bold;
+}
+
+/* TTS Speaking trigger button in card */
+.btn-tts {
+  background-color: var(--primary-light);
+  border: 1px solid var(--border-color);
+  color: var(--primary-color);
+  padding: 0.5rem 0.75rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  border-radius: 4px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  width: fit-content;
+}
+
+.btn-tts:hover {
+  background-color: #dcfce7;
+}
+
+.btn-tts.speaking {
+  background-color: var(--accent-orange-light);
+  border-color: #ffedd5;
+  color: var(--accent-orange);
+  animation: none;
+}
+
+/* Form layout for state/lang overrides */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  width: 100%;
+}
+
+.form-label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.dropdown-select {
+  padding: 0.75rem;
+  border: 2px solid #cbd5e1;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  font-family: var(--font-family);
+  background-color: var(--text-white);
+  outline: none;
+  width: 100%;
+}
+
+.dropdown-select:focus {
+  border-color: var(--primary-color);
+}
+
+/* Profile summary card inside results */
+.summary-container {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.5rem;
+  padding: 0.85rem 1rem;
+  font-size: 0.85rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+}
+
+.summary-item {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.summary-item-label {
+  color: var(--text-muted);
+}
+
+.summary-item-value {
+  font-weight: 600;
+}
+
+/* Dev diagnostics collapsible bottom drawer */
+.dev-diagnostics-drawer {
+  background-color: #f1f5f9;
+  border-top: 2px solid #cbd5e1;
+  color: #334155;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  font-family: monospace;
+  font-size: 0.75rem;
+  max-height: 8rem;
+  width: 100%;
+  z-index: 60;
+}
+
+.dev-diagnostics-header {
+  background-color: #cbd5e1;
+  padding: 0.35rem 0.75rem;
+  font-weight: bold;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  user-select: none;
+}
+
+.dev-diagnostics-content {
+  padding: 0.5rem 0.75rem;
+  overflow-y: auto;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.dev-diagnostic-line {
+  line-height: 1.3;
+  border-bottom: 1px dashed #cbd5e1;
+  padding-bottom: 0.15rem;
+}

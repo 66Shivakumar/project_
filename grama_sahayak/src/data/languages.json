@@ -1,0 +1,58 @@
+[
+  {
+    "code": "en",
+    "name": "English",
+    "nativeName": "English",
+    "locale": "en-IN",
+    "active": true
+  },
+  {
+    "code": "te",
+    "name": "Telugu",
+    "nativeName": "తెలుగు",
+    "locale": "te-IN",
+    "active": true
+  },
+  {
+    "code": "hi",
+    "name": "Hindi",
+    "nativeName": "हिन्दी",
+    "locale": "hi-IN",
+    "active": true
+  },
+  {
+    "code": "ta",
+    "name": "Tamil",
+    "nativeName": "தமிழ்",
+    "locale": "ta-IN",
+    "active": false
+  },
+  {
+    "code": "kn",
+    "name": "Kannada",
+    "nativeName": "ಕನ್ನಡ",
+    "locale": "kn-IN",
+    "active": false
+  },
+  {
+    "code": "mr",
+    "name": "Marathi",
+    "nativeName": "मराठी",
+    "locale": "mr-IN",
+    "active": false
+  },
+  {
+    "code": "bn",
+    "name": "Bengali",
+    "nativeName": "বাংলা",
+    "locale": "bn-IN",
+    "active": false
+  },
+  {
+    "code": "ml",
+    "name": "Malayalam",
+    "nativeName": "മലയാളം",
+    "locale": "ml-IN",
+    "active": false
+  }
+]
